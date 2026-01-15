@@ -1,0 +1,7 @@
+__pycache__
+**/__pycache__/*
+models
+logs
+.DS_Store
+**/.DS_Store
+game.py
