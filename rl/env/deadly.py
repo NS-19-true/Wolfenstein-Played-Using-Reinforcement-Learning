@@ -1,3 +1,36 @@
+"""
+Deadly Corridor Level Environment for Wolfenstein 3D RL
+
+This module implements the Deadly Corridor level environment with three
+difficulty tiers (Easy, Medium, Hard). This is the most challenging level
+requiring complex navigation through narrow corridors with many enemies.
+
+Environment Details:
+- Objective: Navigate through deadly corridors and reach the exit
+- Observation: 84x84 grayscale rendering of first-person view
+- Action Space: 5 discrete actions (forward, backward, strafe left/right, shoot)
+- Reward: Completion bonus, -1 per step, +1 for kills, penalties for damage
+- Episode Length: Up to 1000 steps
+- Difficulty Levels: Easy (1), Medium (2), Hard (3)
+
+Features:
+- Three independent difficulty configurations with escalating enemy density
+- Narrow corridor navigation with complex pathfinding requirements
+- Flag-based progress tracking and exit detection
+- Advanced raycasting rendering with texture mapping
+- Reward shaping for progress and exploration
+- Curriculum learning support (progressive difficulty)
+- Sparse and dense reward variants for research
+
+Difficulty Progression:
+- Easy: Basic corridor setup with fewer enemies
+- Medium: Increased enemy count and improved AI
+- Hard: Dense enemy spawning and complex maze layout
+
+This level supports curriculum learning where agents can progress from Easy
+to Medium to Hard difficulty for improved learning efficiency.
+"""
+
 import os
 import cv2
 import gym

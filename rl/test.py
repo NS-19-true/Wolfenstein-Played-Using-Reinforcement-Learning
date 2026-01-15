@@ -1,3 +1,20 @@
+"""
+Testing Module for Trained PPO Agent
+
+This module provides functionality to test trained PPO models in the Wolfenstein 3D
+game environments. It includes:
+
+- test(): Evaluate a trained model on the game
+- test_random(): Baseline testing with random actions (for comparison)
+
+The testing module allows visualization of agent behavior by rendering the game
+and collecting episode statistics including rewards and episode lengths.
+
+Usage:
+    model = PPO.load(model_path)
+    test(env, model_path, episodes=10)
+"""
+
 import time
 from gym import Env
 

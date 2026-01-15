@@ -1,3 +1,29 @@
+"""
+Defend The Center Level Environment for Wolfenstein 3D RL
+
+This module implements the Defend level environment as an OpenAI Gym compatible
+environment. The Defend level requires the agent to protect a central position
+while enemies attack from multiple directions.
+
+Environment Details:
+- Objective: Defend the center position and survive waves of enemies
+- Observation: 84x84 grayscale rendering of first-person view
+- Action Space: 5 discrete actions (forward, backward, strafe left/right, shoot)
+- Reward: +1 for killing enemies, -1 per step, penalty for leaving center
+- Episode Length: Up to 1000 steps
+
+Features:
+- Central defense area with boundary enforcement
+- Penalty system for straying from center
+- Wave-based enemy spawning mechanics
+- Raycasting-based 3D rendering with texture mapping
+- Enemy pathfinding and collision detection
+- Health/ammo visualization on screen
+
+This level presents increased difficulty compared to Basic by restricting
+movement and introducing multiple simultaneous threats.
+"""
+
 import os
 import cv2
 import gym

@@ -1,3 +1,31 @@
+"""
+Command-Line Argument Parser for Wolfenstein 3D RL
+
+This module handles parsing and validation of command-line arguments for the
+Wolfenstein 3D reinforcement learning project. Supported arguments include:
+
+Game Level:
+    --level {basic|defend|deadly}: Select the game level to train/test
+
+Mode Selection:
+    --train: Enter training mode
+    --test: Enter testing mode
+    --curr: Enable curriculum learning (deadly level only)
+
+Skill Level (Deadly only):
+    --skill {1|2|3}: Set difficulty (1=Easy, 2=Medium, 3=Hard)
+
+Other Parameters:
+    --seed: Random seed for reproducibility
+    --steps: Number of environment steps for model loading
+    --model_load: Steps to load for curriculum learning
+
+Examples:
+    python main.py --level basic --train
+    python main.py --level deadly --train --skill 3 --curr
+    python main.py --level deadly --test --skill 2 --steps 700000
+"""
+
 import sys
 import argparse
 

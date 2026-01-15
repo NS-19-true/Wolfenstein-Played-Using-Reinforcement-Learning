@@ -1,3 +1,23 @@
+"""
+Game Utility Functions for Rendering and Game Logic
+
+This module provides helper functions for game rendering and mechanics:
+
+Rendering Utilities:
+- draw_minimap(): Render top-down map view with player position
+- draw_sprites(): Render enemy sprites with distance scaling
+- render_ui(): Display HUD elements (health, ammo, score)
+
+Game Logic:
+- Collision detection helpers
+- Distance calculations
+- Angle normalization
+- Map navigation checks
+
+These utilities support both the main game rendering pipeline and
+diagnostic visualization (minimap mode) useful for debugging agent behavior.
+"""
+
 import pygame
 from math import sin, cos
 from src.base import MAP, MAP_SIZE, MAP_SCALE

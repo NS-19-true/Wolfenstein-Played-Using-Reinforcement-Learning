@@ -1,3 +1,26 @@
+"""
+Training Module for PPO Agent in Wolfenstein 3D Environment
+
+This module implements the training pipeline for the Proximal Policy Optimization
+(PPO) agent in the Wolfenstein 3D game environments. It handles:
+
+- Model initialization and configuration
+- Training loop with logging and callbacks
+- Device management (CPU/GPU)
+- Curriculum learning support for progressive difficulty
+- Model checkpointing and saving
+
+The module provides two main functions:
+- train(): Standard training for basic and defend levels
+- curr_learn(): Curriculum learning for deadly corridor levels
+
+Key Features:
+- Automatic GPU acceleration if available
+- Real-time performance logging via TensorBoard
+- Periodic model checkpointing
+- Support for loading pre-trained models
+"""
+
 import torch
 from gym import Env
 

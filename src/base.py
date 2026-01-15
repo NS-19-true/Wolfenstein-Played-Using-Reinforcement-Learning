@@ -1,3 +1,29 @@
+"""
+Base Game Constants and Configuration
+
+This module defines fundamental constants and configuration parameters for the
+Wolfenstein 3D raycasting engine, including:
+
+Screen Configuration:
+- Resolution: 320x200 (classic VGA resolution matching original Wolfenstein 3D)
+- Aspect ratio optimized for raycasting performance
+
+Camera/Raycasting Parameters:
+- Field of View (FOV): π/3 (60 degrees)
+- Ray-per-pixel calculation for screen rendering
+- Angular step between adjacent rays
+
+Game World Parameters:
+- Map scales and offsets for different levels
+- Texture and sprite rendering settings
+- Collision detection thresholds
+
+These constants are shared across all game modules and environments. Changes
+here affect rendering quality and game behavior across all levels.
+
+Reference: Classic Wolfenstein 3D raycasting technique
+"""
+
 from math import pi
 from typing import Tuple, List
 

@@ -1,3 +1,27 @@
+"""
+Enemy/NPC Entity for Wolfenstein 3D Game
+
+This module defines the Enemy class representing non-player characters (NPCs)
+in the game. Enemies are hostile entities that the agent must combat.
+
+Features:
+- Position tracking (x, y coordinates)
+- Health and damage mechanics
+- Sprite rendering with distance-based scaling
+- Attack detection and player damage
+- Static and dynamic placement options
+- Distance-based visibility and interaction
+
+The Enemy class handles:
+- Sprite rendering scaled by distance for 3D effect
+- Collision detection with player
+- Attack range and damage calculation
+- Death state and cleanup
+
+Enemies patrol the level and attack the player when within range, providing
+the primary challenge for the agent in combat scenarios.
+"""
+
 from src.textures import enemy
 
 

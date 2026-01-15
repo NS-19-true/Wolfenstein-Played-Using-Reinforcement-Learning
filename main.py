@@ -1,3 +1,21 @@
+"""
+Main Entry Point for Wolfenstein 3D RL Training & Testing
+
+This module serves as the primary entry point for the Wolfenstein 3D game
+combined with Reinforcement Learning (RL). It handles command-line argument
+parsing and orchestrates the training/testing pipeline for three game levels:
+- Basic: Simple navigation and combat
+- Defend: Defending a central position
+- Deadly: Complex scenarios with multiple difficulty levels
+
+Supports both training and testing modes with curriculum learning for
+progressive difficulty progression.
+
+Usage:
+    python main.py --level basic --train
+    python main.py --level deadly --test --steps 700000 --skill 1
+"""
+
 import sys
 
 from rl.config import *

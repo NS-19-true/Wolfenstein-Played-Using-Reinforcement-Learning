@@ -1,3 +1,30 @@
+"""
+Basic Level Environment for Wolfenstein 3D RL
+
+This module implements the Basic game level environment as an OpenAI Gym
+compatible environment. The Basic level represents the simplest scenario
+where the agent must navigate and engage with enemies in an open arena.
+
+Environment Details:
+- Objective: Survive and eliminate enemies in a basic maze
+- Observation: 84x84 grayscale rendering of first-person view
+- Action Space: 5 discrete actions (forward, backward, strafe left/right, shoot)
+- Reward: +1 for killing enemies, -1 per step, completion bonus
+- Episode Length: Up to 1000 steps
+
+Features:
+- Raycasting-based 3D rendering (pseudo-3D like original Wolfenstein 3D)
+- Enemy spawning and AI navigation
+- Texture-mapped walls and sprites
+- Real-time frame rendering and frame stacking
+
+The environment inherits from gym.Env and provides the standard gym interface:
+- reset(): Initialize episode
+- step(action): Execute action and return observation, reward, done, info
+- render(): Display game view (human mode) or return RGB array
+- close(): Clean up resources
+"""
+
 import gym
 import cv2
 import pygame

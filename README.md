@@ -57,8 +57,8 @@ If you use this project in your research or work, please cite it as follows:
 
 ## Authors
 
-- **Samrat Singh** (PUL075BEI031) - Institute of Engineering, Tribhuvan University
 - **Skein Neupane** (PUL075BEI037) - Institute of Engineering, Tribhuvan University
+- **Samrat Singh** (PUL075BEI031) - Institute of Engineering, Tribhuvan University
 - **Sushant Pandey** (PUL075BEI045) - Institute of Engineering, Tribhuvan University
 - **Yachu Raja Joshi** (PUL075BEI048) - Institute of Engineering, Tribhuvan University
 

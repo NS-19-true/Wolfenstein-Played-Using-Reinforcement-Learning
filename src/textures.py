@@ -1,3 +1,27 @@
+"""
+Texture and Sprite Asset Management
+
+This module loads and manages all visual assets used in the game rendering:
+
+Textures:
+- background: Full-screen background for ceiling/floor
+- walls: Tileset containing wall textures (single 64x64 stone wall)
+
+Sprites:
+- enemy: Enemy soldier sprite for rendering
+- flag: Exit flag sprite (128x128) for level completion marker
+- gun: Weapon sprites including idle and firing animations
+
+Asset Details:
+- All textures use PNG format with alpha channel where needed
+- Wall textures: 64x64 pixel tiles
+- Sprites: Variable size, pre-scaled for rendering
+- Gun animation: 4-frame sequence for shooting feedback
+
+Assets are loaded at module import time for fast runtime access during
+raycasting rendering and sprite drawing operations.
+"""
+
 import pygame
 
 # textures

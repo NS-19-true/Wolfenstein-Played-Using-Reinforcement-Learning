@@ -1,3 +1,27 @@
+"""
+Utility Functions for Environment and Training Management
+
+This module provides helper functions for managing game environments, model
+paths, and training configurations. It serves as the interface layer between
+the main script and the environment/training modules.
+
+Key Functions:
+- get_env(): Create environment instance for specified level/difficulty
+- get_dir(): Get log and model save directories
+- get_model_dir(): Locate saved model checkpoint
+- get_deadly_model_path(): Get model path for deadly corridor levels
+- get_n_steps(): Get appropriate training steps per level
+- get_difficulty_multiplier(): Adjust rewards based on difficulty
+
+Supported Levels:
+- basic: Simple navigation and combat
+- defend: Central position defense
+- deadly: Complex corridor navigation (3 difficulties)
+
+This module centralizes path management and environment creation logic,
+making it easy to modify configuration without changing core training code.
+"""
+
 from gym import Env
 from typing import Tuple, Literal, Dict, Optional
 

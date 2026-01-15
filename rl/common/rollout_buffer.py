@@ -1,3 +1,28 @@
+"""
+Experience Replay Buffer for PPO Training
+
+This module implements the rollout buffer used to collect and manage experience
+trajectories during PPO training. The buffer stores:
+
+- Observations: Game state observations
+- Actions: Actions taken by the agent
+- Rewards: Immediate rewards received
+- Values: Value function estimates
+- Log probabilities: Action probabilities
+- Advantages: Computed advantages for policy updates
+- Returns: Discounted cumulative rewards
+
+Features:
+- Efficient batch collection and sampling
+- Advantage and return computation using GAE
+- Support for both single and vectorized environments
+- GPU acceleration for tensor operations
+- Normalization and preprocessing support
+
+The buffer follows the on-policy paradigm where collected experiences are
+used for training and then discarded, unlike off-policy methods.
+"""
+
 from typing import Generator, Optional, Union, NamedTuple
 
 import torch

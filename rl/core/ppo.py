@@ -1,3 +1,30 @@
+"""
+Proximal Policy Optimization (PPO) Agent Implementation
+
+This module implements the Proximal Policy Optimization (PPO) algorithm, a
+state-of-the-art policy gradient method for deep reinforcement learning.
+
+PPO is an on-policy algorithm that uses:
+- Actor-Critic architecture with separate policy and value networks
+- Clipped objective to prevent destructively large policy updates
+- Generalized Advantage Estimation (GAE) for variance reduction
+- Multiple epochs of mini-batch updates per collect cycle
+
+Key Features:
+- GPU acceleration support (CUDA)
+- CNN and MLP policy options for different observation types
+- TensorBoard logging for monitoring training progress
+- Checkpointing and model persistence
+- Compatible with OpenAI Gym environments
+
+The implementation extends stable-baselines3 foundation with custom
+optimizations for the Wolfenstein 3D environment.
+
+References:
+    Schulman et al., 2017: "Proximal Policy Optimization Algorithms"
+    https://arxiv.org/abs/1707.06347
+"""
+
 import sys
 import time
 from typing import Any, Dict, Tuple, List, Optional, Type, TypeVar, Union

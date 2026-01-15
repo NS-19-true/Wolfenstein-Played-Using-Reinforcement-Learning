@@ -1,3 +1,20 @@
+"""
+Training Callback for Model Checkpointing and Logging
+
+This module implements a custom callback class for the PPO training loop.
+The TrainAndLoggingCallback periodically saves model checkpoints during
+training based on a specified frequency.
+
+Features:
+- Periodic model checkpoint saving
+- Customizable save frequency
+- Integration with stable-baselines3 training loop
+- Support for distributed training logging
+
+The callback is invoked at each training step and saves the model every
+check_freq steps to enable resuming training and analyzing performance.
+"""
+
 import os
 from stable_baselines3.common.callbacks import BaseCallback
 
